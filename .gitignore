@@ -1,0 +1,26 @@
+# Locally generated data
+__pycache__/
+*.pyc
+.DS_Store
+*.zip
+build/
+dist/
+LAKI iBOM/
+*.kicad_prl
+*.kicad_pro
+*.kicad_sch
+*.kicad_pcb
+!examples/Orbit.kicad_pcb
+*.lck
+*-backups/
+*.csv
+*.xlsx
+*.step
+*.gbr
+*.drl
+*.html
+!src/index.html
+.env*
+*.key
+*.pem
+.venv/

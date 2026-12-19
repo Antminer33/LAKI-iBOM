@@ -1,0 +1,17 @@
+{
+  "$schema": "https://go.kicad.org/api/schemas/v1",
+  "identifier": "local.laki.pcb",
+  "name": "LAKI iBOM",
+  "description": "Offline assembly and inspection for KiCad 11",
+  "runtime": {"type":"python","min_version":"3.10"},
+  "actions": [{
+    "identifier": "laki-assembly",
+    "name": "LAKI iBOM",
+    "description": "LAKI iBOM 1.0.3 • Assembly map • Монтаж и контроль • 装配和质检",
+    "entrypoint": "laki.py",
+    "show-button": true,
+    "scopes": ["pcb"],
+    "icons-light": ["icon.png", "icon48.png"],
+    "icons-dark": ["icon.png", "icon48.png"]
+  }]
+}
