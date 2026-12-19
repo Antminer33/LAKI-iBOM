@@ -78,4 +78,6 @@ Read the [development and test notes](docs/DEVELOPMENT.md) or [report an issue](
 
 **Compatibility** · Plugin launch and export tested on macOS with KiCad 11. Windows and Linux are declared in the manifest and await platform verification.
 
-**License** · [MIT](LICENSE). The license covers the plugin code. Your designs and inspection records remain yours.
+**License** · [MIT](LICENSE)
+
+This license covers the LAKI iBOM plugin code only. No rights to PCB designs, BOMs, production data or inspection results are granted by this license.
