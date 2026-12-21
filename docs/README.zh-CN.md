@@ -5,16 +5,16 @@
 ![LAKI iBOM — 适用于 KiCad 11 的交互式装配图](assets/cover.png)
 
 <p align="center">
-  <a href="https://github.com/Antminer33/LAKI-iBOM/releases/download/v1.0.3/LAKI_iBOM_1.0.3_KiCad11.zip"><strong>下载插件</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Antminer33/LAKI-iBOM/releases/download/v1.0.3/Orbit_Factory.html"><strong>体验中文版工厂装配图</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Antminer33/LAKI-iBOM/releases/tag/v1.0.3">版本说明</a>
+  <a href="https://github.com/Develop33-ru/LAKI-iBOM/releases/download/v1.0.3/LAKI_iBOM_1.0.3_KiCad11.zip"><strong>下载插件</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Develop33-ru/LAKI-iBOM/releases/download/v1.0.3/Orbit_Factory.html"><strong>体验中文版工厂装配图</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Develop33-ru/LAKI-iBOM/releases/tag/v1.0.3">版本说明</a>
 </p>
 
 **LAKI iBOM** 将 KiCad 中打开的 PCB 转换为交互式装配图、物料清单和贴装坐标文件。工程师可以核对 BOM 和坐标，装配人员可以按位号查找元件，质检人员可以按单板序列号记录缺陷并附上照片。装配图是独立的 HTML 文件，使用现代桌面浏览器即可离线查看，无需在工位上安装 KiCad。
 
 ## 用 Orbit 样板体验装配流程
 
-下载 [Orbit_Factory.html](https://github.com/Antminer33/LAKI-iBOM/releases/download/v1.0.3/Orbit_Factory.html)，保存到本地后用浏览器打开。样板包含 29 个待装元件、1 个不贴装位号和 4 个安装孔。
+下载 [Orbit_Factory.html](https://github.com/Develop33-ru/LAKI-iBOM/releases/download/v1.0.3/Orbit_Factory.html)，保存到本地后用浏览器打开。样板包含 29 个待装元件、1 个不贴装位号和 4 个安装孔。
 
 1. 选择**双面**，搜索 `100nF`，点击分组行。顶层的 6 个电容会同时高亮。
 2. 放大底层，顶层的比例保持不变。找到虚线框中的 **R9**，该位置不贴装。
@@ -26,7 +26,7 @@
 
 ## 在 KiCad 11 中安装
 
-1. 下载 [LAKI_iBOM_1.0.3_KiCad11.zip](https://github.com/Antminer33/LAKI-iBOM/releases/download/v1.0.3/LAKI_iBOM_1.0.3_KiCad11.zip)，保留 ZIP 格式。GitHub 自动生成的 **Source code** 压缩包仅供开发使用。
+1. 下载 [LAKI_iBOM_1.0.3_KiCad11.zip](https://github.com/Develop33-ru/LAKI-iBOM/releases/download/v1.0.3/LAKI_iBOM_1.0.3_KiCad11.zip)，保留 ZIP 格式。GitHub 自动生成的 **Source code** 压缩包仅供开发使用。
 2. 在 KiCad 主窗口中打开 **Plugin and Content Manager → Install from File**，选择上述 ZIP 文件。已安装 LAKI PCB 的用户可直接确认更新。
 3. 在插件首选项中启用 **IPC API**，选择可用的 Python 3.10 或更高版本，等待 KiCad 安装 `kicad-python==0.9.3`。首次安装依赖项时可能需要联网。
 4. 至少保存一次 PCB，并确保当前 KiCad 实例中仅打开一块 PCB。点击 PCB 编辑器工具栏上的绿色 **LAKI / iBOM** 按钮，或选择 **Tools → External Plugins → LAKI iBOM**。
@@ -74,6 +74,6 @@ python3 src/laki.py examples/Orbit.kicad_pcb --no-open --out build/orbit
 python3 build.py LAKI_iBOM_1.0.3_KiCad11.zip
 ```
 
-[开发与测试](DEVELOPMENT.md) · [反馈问题](https://github.com/Antminer33/LAKI-iBOM/issues) · [MIT 许可证](../LICENSE)
+[开发与测试](DEVELOPMENT.md) · [反馈问题](https://github.com/Develop33-ru/LAKI-iBOM/issues) · [MIT 许可证](../LICENSE)
 
 已在 macOS 和 KiCad 11 上验证插件启动及导出功能。插件清单中还列出了 Windows 和 Linux，这两个平台有待实机验证。

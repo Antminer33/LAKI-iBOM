@@ -5,16 +5,16 @@
 ![LAKI iBOM — интерактивные карты монтажа для KiCad 11](assets/cover.png)
 
 <p align="center">
-  <a href="https://github.com/Antminer33/LAKI-iBOM/releases/download/v1.0.3/LAKI_iBOM_1.0.3_KiCad11.zip"><strong>Скачать плагин</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Antminer33/LAKI-iBOM/releases/download/v1.0.3/Orbit_Engineer.html"><strong>Попробовать без KiCad</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Antminer33/LAKI-iBOM/releases/tag/v1.0.3">Релиз 1.0.3</a>
+  <a href="https://github.com/Develop33-ru/LAKI-iBOM/releases/download/v1.0.3/LAKI_iBOM_1.0.3_KiCad11.zip"><strong>Скачать плагин</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Develop33-ru/LAKI-iBOM/releases/download/v1.0.3/Orbit_Engineer.html"><strong>Попробовать без KiCad</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Develop33-ru/LAKI-iBOM/releases/tag/v1.0.3">Релиз 1.0.3</a>
 </p>
 
 **LAKI iBOM** создаёт интерактивную карту монтажа из открытой платы KiCad. Инженер может сверить спецификацию и координаты, монтажник — найти нужные детали на обеих сторонах платы, а контролёр — приложить фото дефекта к конкретной позиции и серийному номеру. Карта работает без интернета в обычном настольном браузере.
 
 ## Попробуйте на демонстрационной плате Orbit
 
-Скачайте [Orbit_Engineer.html](https://github.com/Antminer33/LAKI-iBOM/releases/download/v1.0.3/Orbit_Engineer.html) и откройте файл в браузере. В примере 29 устанавливаемых компонентов, одна позиция DNP и четыре крепёжных отверстия.
+Скачайте [Orbit_Engineer.html](https://github.com/Develop33-ru/LAKI-iBOM/releases/download/v1.0.3/Orbit_Engineer.html) и откройте файл в браузере. В примере 29 устанавливаемых компонентов, одна позиция DNP и четыре крепёжных отверстия.
 
 1. Включите **Обе стороны**. В строке поиска наберите `100nF` и нажмите на группу. На верхней стороне подсветятся шесть конденсаторов.
 2. Увеличьте нижнюю сторону. Масштаб верхней останется прежним. Найдите **R9** в пунктирной рамке — эту позицию пропускают при монтаже.
@@ -26,7 +26,7 @@
 
 ## Установка в KiCad 11
 
-1. Скачайте [LAKI_iBOM_1.0.3_KiCad11.zip](https://github.com/Antminer33/LAKI-iBOM/releases/download/v1.0.3/LAKI_iBOM_1.0.3_KiCad11.zip). Распаковывать файл не нужно. Архив **Source code** предназначен для разработки.
+1. Скачайте [LAKI_iBOM_1.0.3_KiCad11.zip](https://github.com/Develop33-ru/LAKI-iBOM/releases/download/v1.0.3/LAKI_iBOM_1.0.3_KiCad11.zip). Распаковывать файл не нужно. Архив **Source code** предназначен для разработки.
 2. В главном окне KiCad выберите **Менеджер плагинов и контента → Установить из файла**. Укажите скачанный ZIP. Если уже стоит LAKI PCB, подтвердите обновление.
 3. В настройках плагинов включите **IPC API**, укажите Python 3.10 или новее и дождитесь установки `kicad-python==0.9.3`. При первой настройке может понадобиться интернет.
 4. Сохраните плату хотя бы один раз. В текущем экземпляре KiCad оставьте открытой одну плату. Нажмите бирюзовую кнопку **LAKI / iBOM** или откройте **Инструменты → Внешние плагины → LAKI iBOM**.
@@ -74,6 +74,6 @@ python3 src/laki.py examples/Orbit.kicad_pcb --no-open --out build/orbit
 python3 build.py LAKI_iBOM_1.0.3_KiCad11.zip
 ```
 
-[Разработка и тесты](DEVELOPMENT.md) · [Сообщить об ошибке](https://github.com/Antminer33/LAKI-iBOM/issues) · [Лицензия MIT](../LICENSE)
+[Разработка и тесты](DEVELOPMENT.md) · [Сообщить об ошибке](https://github.com/Develop33-ru/LAKI-iBOM/issues) · [Лицензия MIT](../LICENSE)
 
 Запуск и экспорт проверены на macOS с KiCad 11. Windows и Linux указаны в манифесте, проверка на этих платформах ещё предстоит.

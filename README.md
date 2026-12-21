@@ -5,16 +5,16 @@
 ![LAKI iBOM — Interactive assembly maps for KiCad 11](docs/assets/cover.png)
 
 <p align="center">
-  <a href="https://github.com/Antminer33/LAKI-iBOM/releases/download/v1.0.3/LAKI_iBOM_1.0.3_KiCad11.zip"><strong>Download for KiCad 11</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Antminer33/LAKI-iBOM/releases/download/v1.0.3/Orbit_Engineer.html"><strong>Try the offline demo</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Antminer33/LAKI-iBOM/releases/tag/v1.0.3">Release notes</a>
+  <a href="https://github.com/Develop33-ru/LAKI-iBOM/releases/download/v1.0.3/LAKI_iBOM_1.0.3_KiCad11.zip"><strong>Download for KiCad 11</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Develop33-ru/LAKI-iBOM/releases/download/v1.0.3/Orbit_Engineer.html"><strong>Try the offline demo</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Develop33-ru/LAKI-iBOM/releases/tag/v1.0.3">Release notes</a>
 </p>
 
 **LAKI iBOM** turns an open KiCad board into a searchable bill of materials, an interactive placement map and a separate package for the assembly team. The map is a self-contained HTML file. Anyone with a modern desktop browser can inspect a board offline, even at a workstation without KiCad.
 
 ## Try it on Orbit
 
-Download the [engineering demo](https://github.com/Antminer33/LAKI-iBOM/releases/download/v1.0.3/Orbit_Engineer.html), open it locally and choose **EN** in the top bar. Orbit is a fictional, unrouted layout with 29 fitted parts, one deliberately unpopulated resistor and four mounting holes.
+Download the [engineering demo](https://github.com/Develop33-ru/LAKI-iBOM/releases/download/v1.0.3/Orbit_Engineer.html), open it locally and choose **EN** in the top bar. Orbit is a fictional, unrouted layout with 29 fitted parts, one deliberately unpopulated resistor and four mounting holes.
 
 1. Select **Both** and search for `100nF`. Click the grouped row to light up all six capacitors.
 2. Zoom in on the bottom side. The top view stays put. Find **R9** and check its dashed do-not-fit outline.
@@ -26,7 +26,7 @@ Download the [engineering demo](https://github.com/Antminer33/LAKI-iBOM/releases
 
 ## Install in KiCad 11
 
-1. Download [LAKI_iBOM_1.0.3_KiCad11.zip](https://github.com/Antminer33/LAKI-iBOM/releases/download/v1.0.3/LAKI_iBOM_1.0.3_KiCad11.zip). Keep the ZIP intact. GitHub’s automatic source archives are for development.
+1. Download [LAKI_iBOM_1.0.3_KiCad11.zip](https://github.com/Develop33-ru/LAKI-iBOM/releases/download/v1.0.3/LAKI_iBOM_1.0.3_KiCad11.zip). Keep the ZIP intact. GitHub’s automatic source archives are for development.
 2. In the **KiCad project manager**, open **Plugin and Content Manager → Install from File** and select that ZIP. If you have the earlier LAKI PCB package, confirm the update.
 3. Enable the **IPC API** in the plugin preferences. Set a working Python 3.10+ interpreter and let KiCad install `kicad-python==0.9.3`. Initial dependency setup may need internet access.
 4. Save the board once and keep one PCB open in the current KiCad instance. Click the mint **LAKI / iBOM** button in the PCB Editor or use **Tools → External Plugins → LAKI iBOM**.
@@ -74,7 +74,7 @@ python3 src/laki.py examples/Orbit.kicad_pcb --no-open --out build/orbit
 python3 build.py LAKI_iBOM_1.0.3_KiCad11.zip
 ```
 
-Read the [development and test notes](docs/DEVELOPMENT.md) or [report an issue](https://github.com/Antminer33/LAKI-iBOM/issues). Include your KiCad version, OS, browser and a minimal example you can share publicly.
+Read the [development and test notes](docs/DEVELOPMENT.md) or [report an issue](https://github.com/Develop33-ru/LAKI-iBOM/issues). Include your KiCad version, OS, browser and a minimal example you can share publicly.
 
 **Compatibility** · Plugin launch and export tested on macOS with KiCad 11. Windows and Linux are declared in the manifest and await platform verification.
 
